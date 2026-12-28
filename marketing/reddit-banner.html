@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Feevio Reddit banners</title>
+    <!-- Capture main at 2× on macOS. Desktop is 1072 × 128, #mobile is 1080 × 128. -->
+
+    <style>
+        * { box-sizing: border-box; margin: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+        main {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            display: flex;
+            align-items: center;
+            width: 1072px;
+            height: 128px;
+            padding: 0 56px 0 68px;
+            gap: 32px;
+            white-space: nowrap;
+            color: #fff;
+            background: radial-gradient(ellipse 38% 200% at 100% 4%, #1fbfa3bb, transparent 90%),
+                        linear-gradient(105deg, #095c51, #032f2d 35%, #06453f 70%, #138575);
+        }
+        .brand { display: flex; align-items: center; gap: 12px; font-size: 34px; font-weight: 700; letter-spacing: -.035em; }
+        .brand img { width: 52px; }
+        .message { border-left: 1px solid rgb(255 255 255 / 22%); padding-left: 32px; }
+        h1 { font-size: 43px; line-height: 1.1; letter-spacing: -.035em; word-spacing: 1px; }
+        h1 span { color: #70f5d9; }
+        p { display: flex; align-items: center; gap: 14px; margin-top: 9px; font-size: 16px; font-weight: 500; color: #d0efe8; }
+        p span { padding-left: 14px; border-left: 1px solid rgb(255 255 255 / 26%); }
+        .art { flex: none; margin-left: auto; }
+        main::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: repeating-linear-gradient(125deg, #5eead41c 0 14px, transparent 14px 27px);
+            mask-image: linear-gradient(90deg, black, transparent 22%, transparent 68%, black);
+        }
+        .brand { font-size: 36px; }
+        .art { display: flex; gap: 12px; transform: perspective(900px) rotateX(17deg) rotateY(-10deg) rotateZ(-6deg); }
+        .art b {
+            display: grid;
+            place-items: center;
+            width: 55px;
+            height: 55px;
+            border-radius: 15px;
+            border: 1px solid #d7fff978;
+            background: linear-gradient(135deg, #279d8d, #0b645c);
+            font-size: 34px;
+            font-weight: 500;
+            box-shadow: 0 2px #17675b, 0 7px #09403a, 0 14px 15px #02262080;
+        }
+        .art b:last-child { color: #087669; background: #fff; box-shadow: 0 6px #9acbc4, 0 16px 15px #02262080; }
+        #mobile:target { width: 1080px; gap: 25px; }
+        #mobile:target .brand { font-size: 40px; }
+        #mobile:target .brand img { width: 62px; }
+        #mobile:target .message { padding-left: 25px; }
+        #mobile:target h1 { font-size: 47px; }
+        #mobile:target p { display: none; }
+        #mobile:target .art { gap: 11px; }
+        #mobile:target .brand svg { width: 62px; height: 62px; }
+    </style>
+</head>
+<body>
+    <main id="mobile">
+        <div class="brand"><svg width="53" height="53" viewBox="0 0 54 54" aria-hidden="true">
+            <rect width="54" height="54" rx="13" fill="white"/>
+            <path d="M11 19h32M11 35h32" stroke="#087669" stroke-width="8" stroke-linecap="round"/>
+        </svg>Feevio</div>
+        <div class="message">
+            <h1>Know your <span>net profit.</span></h1>
+            <p>10 calculators <span>iPhone, iPad and Apple Watch</span></p>
+        </div>
+        <div class="art" aria-hidden="true"><b>+</b><b>−</b><b>%</b><b>=</b></div>
+    </main>
+</body>
+</html>
